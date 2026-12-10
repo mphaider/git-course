@@ -6,3 +6,5 @@ output: html_document
 This document describes my first steps with Git and GitHub.
 
 Another line
+
+Added lines directly in GitHub
