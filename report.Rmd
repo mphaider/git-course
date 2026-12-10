@@ -1,0 +1,6 @@
+---
+title: "report"
+output: html_document
+---
+# My fancy report
+This document describes my first steps with Git and GitHub.
